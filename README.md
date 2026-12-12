@@ -4,7 +4,7 @@
 
 ## 下载
 
-[下载 Floating-Stick.mcpack](https://github.com/helei9849-afk/bedrock-floating-stick-addon/releases/latest/download/Floating-Stick.mcpack)
+[下载 Floating-Stick.mcpack](https://raw.githubusercontent.com/helei9849-afk/bedrock-floating-stick-addon/main/Floating-Stick.mcpack)
 
 ## 安装
 
@@ -19,5 +19,5 @@
 ## 文件
 
 - `manifest.json`：行为包清单
-- `tick.json`：每刻运行效果检测函数
+- `functions/tick.json`：每刻运行效果检测函数
 - `functions/float_stick/tick.mcfunction`：检测主手木棒并控制漂浮效果
