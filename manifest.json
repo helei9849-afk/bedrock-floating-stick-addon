@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Floating Stick",
+    "description": "Hold a stick to gain Levitation.",
+    "uuid": "8b00fb2c-02c1-4ad3-b2a4-638d8abf64b3",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "description": "Floating Stick behavior pack",
+      "uuid": "c0fd4369-4514-4a56-beb5-f0b93c1ed4a7",
+      "version": [1, 0, 0]
+    }
+  ]
+}
